@@ -4,11 +4,6 @@
 
 
 
-
-
-
-
-
 网址	支持	软件名字	联系方式	QQ
 http://www.rzsoft.cn/usse-bak.html	只支持Windows	上海软众	021-52400611	
 http://www.dszysoft.com/help_g5.htm	只支持Windows	第三只眼	0514-87785251	4000121200
